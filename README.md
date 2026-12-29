@@ -23,58 +23,41 @@
 
 ## Showcase
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <strong>Public Recruitment Portal</strong><br /><br />
-      <img src="./screenshots/01-public-homepage.png" alt="Public Homepage" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <strong>Overseas Job Listings</strong><br /><br />
-      <img src="./screenshots/02-job-listings.png" alt="Overseas Job Listings" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <strong>CRM Recruitment Pipeline</strong><br /><br />
-      <img src="./screenshots/03-crm-pipeline.png" alt="CRM Recruitment Pipeline" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <strong>CRM Overview Dashboard</strong><br /><br />
-      <img src="./screenshots/04-crm-dashboard.png" alt="CRM Dashboard" width="100%" />
-    </td>
-  </tr>
-</table>
+### 1. Public Recruitment Portal
+<img src="./screenshots/01-public-homepage.png" alt="Public Homepage" width="100%" />
+
+### 2. Overseas Job Listings
+<img src="./screenshots/02-job-listings.png" alt="Overseas Job Listings" width="100%" />
+
+### 3. CRM Recruitment Pipeline
+<img src="./screenshots/03-crm-pipeline.png" alt="CRM Recruitment Pipeline" width="100%" />
+
+### 4. CRM Overview Dashboard
+<img src="./screenshots/04-crm-dashboard.png" alt="CRM Dashboard" width="100%" />
 
 <details>
 <summary><strong>More Screenshots (Employer Portal, Candidate Registration, Visa Pipeline &amp; Mobile Views)</strong></summary>
 <br />
 
+### Foreign Employer Portal
+<img src="./screenshots/05-employer-portal.png" alt="Employer Portal" width="100%" />
+
+### Candidate CV Registration
+<img src="./screenshots/06-candidate-registration.png" alt="Candidate Registration" width="100%" />
+
+### Visa &amp; Deployment Pipeline
+<img src="./screenshots/07-visa-pipeline.png" alt="Visa Processing Pipeline" width="100%" />
+
+### Mobile Views
 <table>
   <tr>
     <td width="50%" align="center">
-      <strong>Foreign Employer Portal</strong><br /><br />
-      <img src="./screenshots/05-employer-portal.png" alt="Employer Portal" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <strong>Candidate CV Registration</strong><br /><br />
-      <img src="./screenshots/06-candidate-registration.png" alt="Candidate Registration" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <strong>Visa &amp; Deployment Pipeline</strong><br /><br />
-      <img src="./screenshots/07-visa-pipeline.png" alt="Visa Processing Pipeline" width="85%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
       <strong>Mobile Homepage</strong><br /><br />
-      <img src="./screenshots/08-mobile-homepage.png" alt="Mobile Homepage" width="260" />
+      <img src="./screenshots/08-mobile-homepage.png" alt="Mobile Homepage" width="280" />
     </td>
     <td width="50%" align="center">
       <strong>Mobile Job Listings</strong><br /><br />
-      <img src="./screenshots/09-mobile-jobs.png" alt="Mobile Job Listings" width="260" />
+      <img src="./screenshots/09-mobile-jobs.png" alt="Mobile Job Listings" width="280" />
     </td>
   </tr>
 </table>
@@ -86,7 +69,7 @@
 ## Features
 
 - **Public Recruitment Portal:** Multi-page web portal with job search & filtering, candidate CV registration, foreign employer inquiry forms, sub-agent onboarding, and blog publishing.
-- **Role-Based CRM Access:** Admin and staff login with CryptoJS SHA-256 password hashing and email 2FA OTP verification.
+- **Role-Based CRM Access:** Role-based staff login with email OTP verification.
 - **Sales & Visa Pipelines:** Stage-by-stage candidate progression (`Lead` → `Confirmed`), dedicated counselor queues, follow-up timelines, and visa/deployment tracking (`Document Collection` → `Deployed`).
 - **Partner & Job Management:** Admin views for managing active job orders, employer inquiries, sub-agent approvals, archived master database records, and agency settings.
 - **Automated Alerts & PWA:** Email confirmations and status updates via Nodemailer, WhatsApp campaign webhook support, and installable PWA configuration.
@@ -97,7 +80,7 @@
 
 - **Framework & UI:** Next.js 16 (App Router), React 19, TypeScript, CSS Modules, Lucide React
 - **Database & Sync:** Firebase Firestore
-- **Auth & Security:** CryptoJS (SHA-256), Email 2FA OTP
+- **Auth & Verification:** Role-based staff login with email OTP verification
 - **Integrations & PWA:** Nodemailer (SMTP), WhatsApp API route (`send-whatsapp`), `@ducanh2912/next-pwa`
 
 ---
